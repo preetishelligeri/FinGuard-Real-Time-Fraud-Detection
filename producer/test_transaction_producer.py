@@ -8,9 +8,9 @@ producer = KafkaProducer(
 )
 
 transaction = {
-    "transaction_id": "TXN006",
-    "user_id": "USER106",
-    "amount": 15000,
+    "transaction_id": "TXN009",
+    "user_id": "USER109",
+    "amount": 4500,
     "location": "Bengaluru",
     "status": "SUCCESS"
 }
